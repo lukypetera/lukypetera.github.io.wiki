@@ -2,7 +2,7 @@ Pro jiná použití, viz [Sulfur (disambiguation)](Sulfur-(rozcestník)).
 
 ***
 
-Potent Sulfur je blok, který se přirozeně generuje v [Sulfur Caves](Sulfur-Caves) na dně Sulfurových jezírek a po umístění pod ni vytváří jedovatý plyn uvnitř i na povrchu vody. Noxiousováný plyn způsobuje hráči 3 sekundy efekut Nausea.
+Potent Sulfur`minecraft:potent_sulfur` je blok, který se přirozeně generuje v [Sulfur Caves](Sulfur-Caves) na dně Sulfurových jezírek a po umístění pod ni vytváří jedovatý plyn uvnitř i na povrchu vody. Noxiousováný plyn způsobuje hráči 3 sekundy efekut Nausea.
 
 ![Potent-Sulfur](https://minecraft.wiki/images/Potent_Sulfur.png?463ff&format=original)
 
