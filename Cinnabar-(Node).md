@@ -1,6 +1,6 @@
 Cinnabar`minecraft:cinnabar_block` je dekorativní kamenná varianta bloku, která se přirozeně vytváří ve [Sulfur Caves](Sulfur-Caves) vedle [Sulfuru](Sulfur-(Node)). Má načervenalý vzhled s lehce šedými skvrnami. Lze z něj vyrobit desky, schody a stěny, a také jeho leštěné, opracované a cihlové varianty.
 
-![Cinnabar](https://minecraft.wiki/images/Cinnabar.png?e0bb3)
+![Cinnabar](https://minecraft.wiki/images/Cinnabar_BE1.png?e0bb3)
 
 # Získání
 ## Těžení
