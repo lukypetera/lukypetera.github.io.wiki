@@ -27,4 +27,4 @@ Tento následující recept je používán jako zvlášť, protože dostávání
 |![alt](https://minecraft.wiki/images/Gold_Nugget_JE3_BE2.png)|![alt](https://minecraft.wiki/images/Gold_Nugget_JE3_BE2.png)|![alt](https://minecraft.wiki/images/Gold_Nugget_JE3_BE2.png)|
 
 # Vydání
-* 26.2-snapshot-?? [číslo nutné kdy v pátek budu tady na kontrolu]
+* 26.2-snapshot-2, 10.04.2026
